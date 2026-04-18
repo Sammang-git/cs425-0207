@@ -1,17 +1,15 @@
-name: CI/CD Pipeline
+# CS425 Assignment Grading System - Starter Codebase
 
-on:
-  push:
-    branches: [ "main", "feature/**" ]
-  pull_request:
-    branches: [ "main" ]
+Welcome to the starter codebase for the **Software Engineering and Project Management** assignment. This project provides a functional, Dockerized web application for grading student assignments. Its purpose is to allow you to focus on project management rather than building a system from scratch.
 
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout code
-        uses: actions/checkout@v4
+Project Overview
 
-      - name: System Check
-        run: echo "CS425 Project CI Pipeline is running successfully"
+This starter kit is a basic PHP, MySQL, and HTML/CSS application that simulates an online assignment grading platform. It comes with a pre-built RESTful API, a database schema, and a user interface for two main roles: **Instructors** and **Students**.
+
+Core Features
+Dockerized Environment: A fully containerized setup using Docker Compose for easy, consistent deployment across all machines. Docker provides a consistent, isolated environment. This is the preferred method.
+
+Access the Application:
+    Once the script finishes, the application will be running. 
+    - **Web Application:** [http://localhost:8080]
+    - **Database Admin (phpMyAdmin):** [http://localhost:8081]
